@@ -1,0 +1,29 @@
+{
+  "name": "agent-world",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "owen",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "tsx backend/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:supervisor": "tsx --test supervisor-poc/next/test/*.test.mjs"
+  },
+  "dependencies": {
+    "node-pty": "1.1.0",
+    "ws": "8.22.2"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/ws": "8.18.2",
+    "fast-check": "4.11.0",
+    "rolldown": "1.2.18",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}

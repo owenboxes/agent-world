@@ -1,0 +1,17 @@
+node_modules/
+dist/
+data/
+.env*
+*.log
+artifacts/
+
+# Supervisor runtime records
+supervisor-poc/**/run*/
+supervisor-poc/**/aw-*/
+supervisor-poc/locks/
+supervisor-poc/next/locks/
+supervisor-poc/*.json
+supervisor-poc/*.jsonl
+supervisor-poc/next/*.json
+supervisor-poc/next/*.jsonl
+supervisor-poc/next/t6-fixtures/tmp-*/
